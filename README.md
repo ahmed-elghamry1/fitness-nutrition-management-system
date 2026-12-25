@@ -1,5 +1,7 @@
 # Fitness & Nutrition Management System
 
+<img width="1915" height="983" alt="dashboard png" src="https://github.com/user-attachments/assets/d7fb4331-3864-4f03-ae6b-97d7f618fc50" />
+
 A desktop fitness and nutrition planning application, built as a four-person integrated college project at Damanhour National University, Faculty of Computers, Information and AI (December 2026).
 
 Java Swing interface over a Microsoft SQL Server database, connected through JDBC.
